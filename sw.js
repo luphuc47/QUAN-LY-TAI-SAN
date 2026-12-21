@@ -1,8 +1,8 @@
 /* QLTS – chạy được khi không có mạng (bản web / cài lên màn hình chính).
    Trang chính: lấy bản mới trên mạng trước, mất mạng thì dùng bản đã lưu.
    Biểu tượng, manifest: dùng bản đã lưu. Không đụng tới Google (đăng nhập, Drive). */
-const CACHE = 'qlts-2026.12.21';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
+const CACHE = 'qlts-2026.12.22';
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

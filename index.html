@@ -14,7 +14,7 @@
 /* Khi mở từ địa chỉ web (GitHub Pages): gắn biểu tượng + manifest để cài lên màn hình chính iPhone/Android.
    Mở bằng file trên máy (file://) thì bỏ qua – không có các file đi kèm. */
 if(/^https?:$/.test(location.protocol)){
-  for(const [rel,href] of [['manifest','manifest.webmanifest'],['apple-touch-icon','icons/icon-180.png'],['icon','icons/icon-192.png']]){
+  for(const [rel,href] of [['manifest','manifest.webmanifest'],['apple-touch-icon','icon-180.png'],['icon','icon-192.png']]){
     const l=document.createElement('link'); l.rel=rel; l.href=href; document.head.appendChild(l);
   }
 }
@@ -409,7 +409,7 @@ body.touch .ctx kbd{display:none}
 <script>
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════════════
-   QLTS – Quản lý Tài sản · phiên bản 2026.12.21 (đồng bộ Google Drive, dùng trên iPhone)
+   QLTS – Quản lý Tài sản · phiên bản 2026.12.22 (đồng bộ Google Drive, dùng trên iPhone)
    Một file duy nhất, không cần internet. Dữ liệu lưu trong trình duyệt
    (localStorage) + sao lưu/khôi phục bằng file JSON.
    ═══════════════════════════════════════════════════════════════════════════ */
@@ -861,7 +861,7 @@ async function loadFromFolder(name){
      thêm nút “Đồng bộ ngay”.
    • Đăng nhập Google bằng chuyển trang (chạy được cả khi cài app lên màn hình chính
      iPhone). Chỉ hoạt động khi mở app từ địa chỉ web https (GitHub Pages).        */
-const GOOGLE_CLIENT_ID = '';                       // ← Client ID OAuth (dạng ....apps.googleusercontent.com)
+const GOOGLE_CLIENT_ID = '798263297916-b97r3nikpnhnafsl9jplep4acfrq7uii.apps.googleusercontent.com';                       // ← Client ID OAuth (dạng ....apps.googleusercontent.com)
 const DS_CFG='qlts_sync', DS_TOK='qlts_tok', DS_PEND='qlts_oauth', DS_FILE='QLTS_dongbo.json', DS_FOLDER='QLTS';
 const DS_SCOPE='https://www.googleapis.com/auth/drive.file', DS_API='https://www.googleapis.com/drive/v3', DS_UP='https://www.googleapis.com/upload/drive/v3';
 const readJSON = k => { try{ return JSON.parse(localStorage.getItem(k)||'null'); }catch{ return null; } };
